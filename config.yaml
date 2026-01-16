@@ -1,0 +1,22 @@
+tibber:
+  api_token: "PASTE_DEIN_TIBBER_TOKEN_HIER"
+  home_index: 0          # falls mehrere Homes existieren
+
+display:
+  openepaperlink:
+    base_url: "http://192.168.2.50"   # IP / Host vom OpenEPaperLink
+    device_id: "123456789a12345"     # genau EIN Display
+  layout:
+    width: 384
+    height: 184
+    margin_left: 4
+    margin_top: 4
+
+render:
+  line_width: 2
+  highlight_current_hour: true
+  cheap_threshold_ct: 25      # optional für spätere Hervorhebung
+  expensive_threshold_ct: 40
+
+output:
+  svg_path: "./data/tibber_today.svg"
